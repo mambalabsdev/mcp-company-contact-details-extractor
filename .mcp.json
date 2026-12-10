@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-company-contact-details-extractor"
+        "@mambalabsdev/mcp-company-contact-details-extractor@1.2.1"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
