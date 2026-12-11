@@ -6,6 +6,8 @@
 
 An MCP server that finds a company contact page and extracts role emails, a phone number and a postal address. It wraps the Mamba Labs [Company Role Email, Phone and Address Finder](https://apify.com/mambalabs/company-contact-details-extractor) actor on Apify and returns a Clay-ready flat JSON row to any MCP client.
 
+![Company Role Email, Phone and Address Finder output sample](docs/screenshots/company-contact-details-extractor.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
