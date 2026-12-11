@@ -22,7 +22,7 @@ An MCP server that finds a company contact page and extracts role emails, a phon
 
 ## What it does
 
-Give it a company domain and it finds that company's contact page, then returns the role email addresses published on it, a main phone number in E.164 where the country resolves, and a postal address. One flat row per company.
+Give it a company domain and it finds that company's contact page, then returns the role email addresses published on it, a main phone number in E.164 where the country resolves, a postal address, the single best role address to use, and a count of the ways to reach the company. One flat row per company.
 
 Named individuals are never returned. An address is kept only when its domain belongs to the company and its local part is in the role vocabulary, so `info@`, `support@`, `sales@` and `privacy@` survive and a person's address is dropped by an allow list rather than by a name detector. The row reports how many addresses were found and how many were rejected and why, so a thin result is never mistaken for a site that publishes nothing.
 
